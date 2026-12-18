@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "launch": "Runenbund.exe",
+  "published": "2026-12-18T10:50:33Z",
+  "files": [
+    {
+      "path": "Runenbund.exe",
+      "size": 104544768,
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "url": "https://github.com/robinmassow86-collab/rappelz2.0-updates/releases/download/v0.1.0/Runenbund.exe"
+    },
+    {
+      "path": "Runenbund.pck",
+      "size": 1987960,
+      "sha256": "502525267df51d34d1f07fefb37a9599caa6c4668633933dd5139d6c58115ae1",
+      "url": "https://github.com/robinmassow86-collab/rappelz2.0-updates/releases/download/v0.1.0/Runenbund.pck"
+    }
+  ]
+}
