@@ -2,7 +2,7 @@
   "latest_version": "0.2.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.0.0",
-  "launcher_url": "https://github.com/robinmassow86-collab/rappelz2.0-updates/releases",
-  "published": "2026-12-18T12:36:28Z",
+  "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
+  "published": "2026-12-18T12:47:14Z",
   "notes": "Phase 2: Click-to-Move, Kamera, Tab-Targeting mit Auswahlring und Ziel-Anzeige, Trainingspuppen und Steinkriecher, Reittier Steppenläufer (R), Gruppen-Anzeige mit HP/MP."
 }
