@@ -1,0 +1,8 @@
+{
+  "latest_version": "0.1.0",
+  "manifest": "manifest.json",
+  "min_launcher_version": "1.0.0",
+  "launcher_url": "https://github.com/robinmassow86-collab/rappelz2.0-updates/releases",
+  "published": "2026-12-18T10:50:33Z",
+  "notes": "Phase 1: Hauptmenü (Solo / Koop hosten / beitreten), Testgebiet „Vergessene Ruinen“, Koop für bis zu 4 Spieler per Direkt-IP, Credits-Menü."
+}
