@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.9.0",
+  "latest_version": "0.10.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-19T18:34:26Z",
-  "notes": "Asset-Einbau: 5 große Open-World-Zonen, 3 Dungeons, ~170 neue Modelle (Helden, Monster, Tiere, Waffen), Effekte, Musik, Credits",
+  "published": "2026-12-19T22:34:19Z",
+  "notes": "Großes Grafik-Update: neue Welt-Optik (Himmel, Wasser, Gras, Schatten, Partikel), neue UI mit Minimap, Weltkarte, Questlog und Icons, Springen, Stadt Glutmark, mehr Helden und Reittiere.",
   "launcher": {
     "version": "1.2.0",
     "size": 104561552,
