@@ -1,8 +1,30 @@
 {
   "latest_version": "0.3.0",
   "manifest": "manifest.json",
-  "min_launcher_version": "1.0.0",
+  "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
   "published": "2026-12-19T06:05:54Z",
-  "notes": "Phase 3: Kampfsystem – Auto-Angriff, 5 Fähigkeiten auf einer Hotbar (1–0, Umschalt/Alt), Abklingzeiten, Zauberleiste, schwebende Schadenszahlen, Gegner greifen an (Aggro, Bedrohung, Leine), Tod und Wiederbelebung – alles im 4er-Koop synchron."
+  "notes": "Phase 3: Kampfsystem – Auto-Angriff, 5 Fähigkeiten auf einer Hotbar (1–0, Umschalt/Alt), Abklingzeiten, Zauberleiste, schwebende Schadenszahlen, Gegner greifen an (Aggro, Bedrohung, Leine), Tod und Wiederbelebung – alles im 4er-Koop synchron. Launcher 1.2.0: Fehler bei 98 % behoben, Launcher aktualisiert sich künftig selbst.",
+  "launcher": {
+    "version": "1.2.0",
+    "size": 104561552,
+    "sha256": "349453ada9518ca657448e5df62076cb63f520c18745ec3d6c41375193a6d286",
+    "parts": [
+      {
+        "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/v1.2.0/RunenbundLauncher.exe.000",
+        "size": 47185920,
+        "sha256": "c6be7b776c08cc96a2e0209a9cda84919a4aff528ede50762dd958af95f11496"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/v1.2.0/RunenbundLauncher.exe.001",
+        "size": 47185920,
+        "sha256": "d6b870ea8472689a80e3726e9f0c46f8a58df36326182a18f96c1edc05215cb8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/v1.2.0/RunenbundLauncher.exe.002",
+        "size": 10189712,
+        "sha256": "62565b6f2bb2dca5e95a74422ab840eec21a4cac4ea4799d1cae17501440730c"
+      }
+    ]
+  }
 }
