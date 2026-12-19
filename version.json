@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.5.0",
+  "latest_version": "0.6.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-19T13:06:48Z",
-  "notes": "Phase 5: Pets und Kreaturenkarten. Wilde Kreaturen auf unter 50 % HP bringen und mit T zähmen (leere Karten: 5 zum Start, Beute-Chance bei Siegen). 15 Pets in 5 Familien mit je 3 Entwicklungsstufen, Pet-Leiste mit Befehlen (G/H/B/V) und Fähigkeiten (F5–F7), Kartenmappe (P) mit Leveling, Entwicklung, Überzüchtung (OB), Unity-Skills und 3 Gürtel-Slots. Alles im Koop synchron. Charaktere bleiben erhalten (5 leere Karten werden ergänzt).",
+  "published": "2026-12-19T13:24:05Z",
+  "notes": "Phase 6: Gegenstände, Beute und Inventar. Inventar & Ausrüstung auf I (oder C): 30 Taschenplätze, 9 Ausrüstungs-Slots, Gold, Händler-Knopf. 56 Gegenstände (Waffen, Schilde, 3 Rüstungssets, Schmuck, Tränke, Würfel, Seelensteine, Materialien). Persönliche Beute: jeder Beteiligte würfelt selbst, Gold sofort, Gegenstände liegen am Boden (seltene mit Lichtsäule) und werden bei Nähe aufgehoben. Kraft- und Schutzwürfel werten Ausrüstung bis +10 auf (Fehlschlag senkt ab +4 um 1, nichts geht kaputt), Seelensteine in Sockeln, Leuchteffekt ab +4/+7/+10 für alle sichtbar. Heiltrank Z, Manatrank N. Alles im Koop host-autoritativ. Bestehende Charaktere bekommen ein Startpaket.",
   "launcher": {
     "version": "1.2.0",
     "size": 104561552,
