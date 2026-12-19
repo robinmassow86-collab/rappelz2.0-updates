@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.7.0",
+  "latest_version": "0.8.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-19T16:20:25Z",
-  "notes": "Phase 7: Stadt, Dungeon und Boss. Das Spiel startet jetzt in der Hauptstadt Glutmark (gegnerfrei) mit Händler Krämer Brusk (Anklicken, nochmal klicken: Kaufen/Verkaufen nur noch in der Nähe des Händlers), Heilerin Mirel (stellt HP/MP her) und Wegweisern. Über leuchtende Portale reist die ganze Gruppe gemeinsam (3 Sekunden Countdown): nach Norden in die Kesselgruft, nach Osten in die Vergessenen Ruinen (dort führt ein Portal zurück). Kesselgruft: Dungeon-Instanz mit zwei Kammern (Rußkobolde, Kesselwächter, Funkenschleudern) und dem Boss Kesselfürst Ormund: drei Phasen mit Helfern, roter Bodenstoß-Warnkreis, Wut in der letzten Phase, mehr HP je Mitspieler, Boss-Leiste oben. Beute bleibt persönlich, nach dem Sieg öffnet das Ausgangsportal. Fortschritt bleibt beim Zonenwechsel erhalten. Alles im Koop host-autoritativ. Platzhalter-Optik (Modelle folgen am Ende).",
+  "published": "2026-12-19T17:10:27Z",
+  "notes": "Phase 8: Server-seitiger Charakterspeicher (der Host speichert die Fortschritte der Mitspieler, Manipulation wird ignoriert), Optionen im Menü (Vollbild, Lautstärke), automatisches Sichern alle 30 s, Installer verfügbar.",
   "launcher": {
     "version": "1.2.0",
     "size": 104561552,
