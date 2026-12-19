@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.8.0",
+  "latest_version": "0.9.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-19T17:10:27Z",
-  "notes": "Phase 8: Server-seitiger Charakterspeicher (der Host speichert die Fortschritte der Mitspieler, Manipulation wird ignoriert), Optionen im Menü (Vollbild, Lautstärke), automatisches Sichern alle 30 s, Installer verfügbar.",
+  "published": "2026-12-19T18:34:26Z",
+  "notes": "Asset-Einbau: 5 große Open-World-Zonen, 3 Dungeons, ~170 neue Modelle (Helden, Monster, Tiere, Waffen), Effekte, Musik, Credits",
   "launcher": {
     "version": "1.2.0",
     "size": 104561552,
