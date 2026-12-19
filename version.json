@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.4.0",
+  "latest_version": "0.5.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-19T12:29:39Z",
-  "notes": "Phase 4: Rassen (Erdgeborene, Lichtgeborene, Schattengeborene), 27 Klassen, Skillbäume mit Job-Punkten, Fähigkeitskarten, Charaktererstellung. Level und Job-Level getrennt, Berufswechsel ab Lv 8 / JLv 5, EXP und JP für jeden Beteiligten pro Sieg. Hinweis: Charaktere sind neu (im Hauptmenü erstellen).",
+  "published": "2026-12-19T13:06:48Z",
+  "notes": "Phase 5: Pets und Kreaturenkarten. Wilde Kreaturen auf unter 50 % HP bringen und mit T zähmen (leere Karten: 5 zum Start, Beute-Chance bei Siegen). 15 Pets in 5 Familien mit je 3 Entwicklungsstufen, Pet-Leiste mit Befehlen (G/H/B/V) und Fähigkeiten (F5–F7), Kartenmappe (P) mit Leveling, Entwicklung, Überzüchtung (OB), Unity-Skills und 3 Gürtel-Slots. Alles im Koop synchron. Charaktere bleiben erhalten (5 leere Karten werden ergänzt).",
   "launcher": {
     "version": "1.2.0",
     "size": 104561552,
