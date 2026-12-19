@@ -1,8 +1,8 @@
 {
-  "latest_version": "0.2.0",
+  "latest_version": "0.3.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.0.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-18T12:47:14Z",
-  "notes": "Phase 2: Click-to-Move, Kamera, Tab-Targeting mit Auswahlring und Ziel-Anzeige, Trainingspuppen und Steinkriecher, Reittier Steppenläufer (R), Gruppen-Anzeige mit HP/MP."
+  "published": "2026-12-19T06:05:54Z",
+  "notes": "Phase 3: Kampfsystem – Auto-Angriff, 5 Fähigkeiten auf einer Hotbar (1–0, Umschalt/Alt), Abklingzeiten, Zauberleiste, schwebende Schadenszahlen, Gegner greifen an (Aggro, Bedrohung, Leine), Tod und Wiederbelebung – alles im 4er-Koop synchron."
 }
