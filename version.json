@@ -1,10 +1,10 @@
 {
-  "latest_version": "0.3.0",
+  "latest_version": "0.4.0",
   "manifest": "manifest.json",
   "min_launcher_version": "1.2.0",
   "launcher_url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/launcher/RunenbundLauncher.zip",
-  "published": "2026-12-19T06:05:54Z",
-  "notes": "Phase 3: Kampfsystem – Auto-Angriff, 5 Fähigkeiten auf einer Hotbar (1–0, Umschalt/Alt), Abklingzeiten, Zauberleiste, schwebende Schadenszahlen, Gegner greifen an (Aggro, Bedrohung, Leine), Tod und Wiederbelebung – alles im 4er-Koop synchron. Launcher 1.2.0: Fehler bei 98 % behoben, Launcher aktualisiert sich künftig selbst.",
+  "published": "2026-12-19T12:29:39Z",
+  "notes": "Phase 4: Rassen (Erdgeborene, Lichtgeborene, Schattengeborene), 27 Klassen, Skillbäume mit Job-Punkten, Fähigkeitskarten, Charaktererstellung. Level und Job-Level getrennt, Berufswechsel ab Lv 8 / JLv 5, EXP und JP für jeden Beteiligten pro Sieg. Hinweis: Charaktere sind neu (im Hauptmenü erstellen).",
   "launcher": {
     "version": "1.2.0",
     "size": 104561552,
