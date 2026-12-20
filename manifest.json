@@ -1,7 +1,7 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "launch": "Runenbund.exe",
-  "published": "2026-12-20T09:37:38Z",
+  "published": "2026-12-20T12:57:44Z",
   "files": [
     {
       "path": "Runenbund.exe",
@@ -28,63 +28,68 @@
     },
     {
       "path": "Runenbund.pck",
-      "size": 511939520,
-      "sha256": "d661ed75fc2fda73e599787472e898759cd64b15af63f731efc5903aee8c6a5b",
+      "size": 521006064,
+      "sha256": "ae45356b6fbc43e294fc1667eba201848823e4790be5340ad46279b142277609",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.000",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.000",
           "size": 47185920,
-          "sha256": "a2850bfc36bd62d843ed251e99910e82a555145107635b79202f9fa4ebadb0e8"
+          "sha256": "0b5a49fd9f9e50cd50d59ec0d59bb6335300a7b849feccb1543aa3965e5fd064"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.001",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.001",
           "size": 47185920,
           "sha256": "11e3db296053d35d2a3db98e879cfadbdddc330bc5383b659f0e858631f3aa43"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.002",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.002",
           "size": 47185920,
-          "sha256": "dca6372b8166bd5b5aed106a85c3b795dec289105e8f943ec298fa7eaec28f0f"
+          "sha256": "e929518701f93e349205ac35a97116747f0c0bbef42b90b56cd1262e7fd587b7"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.003",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.003",
           "size": 47185920,
-          "sha256": "1d1bdeaac5c30ffd55eae767d6d4d2bec06750f6337c103d5e5fe01877e0b55c"
+          "sha256": "55a8ec05eeb0f278a11adfd2b94bf3456cca5671d0ff13f62818ed18c501ced0"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.004",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.004",
           "size": 47185920,
-          "sha256": "fcc784f12376c836c92dbf38aba5504a1dc92163681a36647478e88272f6656c"
+          "sha256": "3dfa221f386815eb2deea06af637c3b3cab2082efc4fcfcee9569783b0b60a27"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.005",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.005",
           "size": 47185920,
-          "sha256": "25db1302d9ef647c8f5cea5f5b0018b80e470a3e56398b5e1aa5720afb84a020"
+          "sha256": "09e27270cb889e079ed36799c5ada32f8ae715ea773197b4812b6597c48ebc2c"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.006",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.006",
           "size": 47185920,
-          "sha256": "33bd2169095cfa94bb58abf418d9f1b2382c8c5f48cbd617ad82268c983abb95"
+          "sha256": "51fbe184489b1bc8a02eefe9a609cf7b08049465113e44af6ba6d258df5c4a31"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.007",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.007",
           "size": 47185920,
-          "sha256": "fe88f53df1cc0cf762fd3945fce8aaf814db6da5acf519d729a79dd42e91d439"
+          "sha256": "851e79707bffb23e97502b8f8e2559911f1744fb81ae9c895f409e74f7daa3ea"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.008",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.008",
           "size": 47185920,
-          "sha256": "35228312770074d8f221ca8ab8db0d7a1c85c6f30e0783de0fc0f9bc1c19c45f"
+          "sha256": "b3301aab01396d116c318b620402b0c8d158e025ca1d5bdeb5b531d716ea5172"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.009",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.009",
           "size": 47185920,
-          "sha256": "594a492d955d8a3a5c1dc3cb8343e659f0a08bb6ebf2ae65c89a7e1c1e90d515"
+          "sha256": "301659aa049f110e1827ffb4599087d0a047e74cb905c5774da5adcefd4edbfa"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.11.0/Runenbund.pck.010",
-          "size": 40080320,
-          "sha256": "ea59c958e4019e5e1e1e80815893e4fb2bdee346c0152bd7b57d1feab5b2ce47"
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.010",
+          "size": 47185920,
+          "sha256": "22024456b8f09c8e60bae0ffe519bcbff5c60ebab6c1ccde0ac298bed79b1f97"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.12.0/Runenbund.pck.011",
+          "size": 1960944,
+          "sha256": "48a0f8269097e5c88e045870ac9c9d5fa1b086913d996479b1fe31c6a9e00ac5"
         }
       ]
     }
