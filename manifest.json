@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "launch": "Runenbund.exe",
-  "published": "2026-12-19T18:34:26Z",
+  "published": "2026-12-19T22:34:19Z",
   "files": [
     {
       "path": "Runenbund.exe",
@@ -28,58 +28,58 @@
     },
     {
       "path": "Runenbund.pck",
-      "size": 433399796,
-      "sha256": "0bec317805aa4ecd65bacc2ff067a1b13865eabbd4cdd7841cfe994a29930f16",
+      "size": 435640656,
+      "sha256": "27899a20226f4e3a8824ce6a8abcddf0be9ab9c9cedbc8532e392af8e4e12ac4",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.000",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.000",
           "size": 47185920,
-          "sha256": "855f177ed572c55a0f91a58bfd5940b8cf7457461db83ea7f140965b49efc4c4"
+          "sha256": "bfedc71cdba1e12ed95b473d958f847087a9fb8d987d61bdd47efe564ac5fa6e"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.001",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.001",
           "size": 47185920,
-          "sha256": "635ccf905eeba62b772bf6a55ed400bd0f31f90718cdffe14b8965ec314e9c02"
+          "sha256": "25e7cef2d4e976b2949653beff0f55c4cab55fb16e55e1c08c03bd8c74f3a968"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.002",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.002",
           "size": 47185920,
-          "sha256": "e9520662a3a5cff93dc886ae8a00a6ac724f22f8ab8b9b3d329a2949f2251361"
+          "sha256": "10a517587e09eed41435e187f7bd919db6db168404329b3d066bceaa026e63d2"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.003",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.003",
           "size": 47185920,
-          "sha256": "33da229c202b7465eea17b15bc910e49817986e0db7fcb1979dde3438baaa981"
+          "sha256": "9411a2598ef73107ee7b5bf307e6287829bee8a74e86dcf40db778605d123e93"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.004",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.004",
           "size": 47185920,
-          "sha256": "43ea79b186fb1224af83c1f9fc9e78b32f70f949bb5c2ea24bf934d7969b01fc"
+          "sha256": "dde0b85236f41151aaf4d0454ed9192f41d59060756b78ed41f5aca6f9f8d09e"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.005",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.005",
           "size": 47185920,
-          "sha256": "f7c32a4b2b5b7568fea5d8c710a051ae80bf8aec3e9c8e462193628433d12bb3"
+          "sha256": "2116f030e32e7c2e89909ec6940dad44713152321d046d38b0e854f7a4a8ae10"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.006",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.006",
           "size": 47185920,
-          "sha256": "886706522ddbdf44c9b7afabb5e0b813126e5fdc725290f8644b494fde01a2cd"
+          "sha256": "f4ba4386aafc622c744bc55bdcc4c35098af9a96fd773f22f4c8f2ac9c35f90b"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.007",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.007",
           "size": 47185920,
-          "sha256": "4d777689d2cd628d1f992cb92c6a303eb6b75d58239d1cae782ac433905ee131"
+          "sha256": "743cb1da042852dd8017d418c64ced7782c25387dd6aae072c05ecbbe20cef36"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.008",
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.008",
           "size": 47185920,
-          "sha256": "fd87eb0aa06a5d5e6d4b46f84280bee52f22c1e81897da11f91028c0eb0c771d"
+          "sha256": "cbf25c2c19440fde60703e1dbc638aaa080408478c646901ee2e279ec9f5a753"
         },
         {
-          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.9.0/Runenbund.pck.009",
-          "size": 8726516,
-          "sha256": "8727e5a27997dcd410256ff2db3a263c3b6f9fa86d76c5db2b9a395e5c4acb13"
+          "url": "https://raw.githubusercontent.com/robinmassow86-collab/rappelz2.0-updates/main/files/v0.10.0/Runenbund.pck.009",
+          "size": 10967376,
+          "sha256": "357154a070dae87532df10784c6ff23e5cc9a533db9ef8ba72a78912cf46ca39"
         }
       ]
     }
